@@ -1,1 +1,1 @@
-Welcome to the pygeoapi wiki!
+This is a LimnoTech fork for the pygeoapi project. This supports our work with USGS and the development of the product. We intentionally are keep the documentation mechanisms (e.g. readmes) in sync with main upstream. So local internal team documentation we use the wiki
